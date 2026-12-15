@@ -1,0 +1,41 @@
+{
+  "name": "Nocturne Beta · GitHub",
+  "identifier": "com.nocturne.gallery.beta.source",
+  "subtitle": "通过 AltStore Classic 获取 Nocturne 测试版",
+  "sourceURL": "https://raw.githubusercontent.com/altale0218/nocturne-releases/altstore-beta/altstore/beta.json",
+  "iconURL": "https://raw.githubusercontent.com/altale0218/nocturne-releases/altstore-beta/altstore/icon.png",
+  "website": "https://nocturne-updates.pages.dev/altstore/",
+  "tintColor": "7853B1",
+  "apps": [
+    {
+      "name": "Nocturne",
+      "bundleIdentifier": "com.nocturne.gallery",
+      "developerName": "Altale",
+      "subtitle": "照片与视频图库 · 测试版",
+      "localizedDescription": "浏览照片与视频，收藏喜爱的影像，使用标点定位视频并在设备间同步。此 AltStore 版本不含灵动岛实时活动扩展。",
+      "iconURL": "https://raw.githubusercontent.com/altale0218/nocturne-releases/altstore-beta/altstore/icon.png",
+      "tintColor": "7853B1",
+      "versions": [
+        {
+          "version": "1.5.77",
+          "buildVersion": "259",
+          "date": "2026-12-15",
+          "localizedDescription": "Nocturne iOS 1.5.77 · build 259 · 测试版\n图库改用系统滚动边缘效果与固定深色渐变，标题和按钮保持白色。iPad 主导航移至顶部，窄窗分行。移除更多和设置页多余的深色遮罩。",
+          "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.77-beta/Nocturne-iOS-1.5.77-259-AltStore.ipa",
+          "size": 2109639,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "仅用于在你启用后验证身份并解锁Nocturne Private；密码入口始终保留。",
+          "NSLocalNetworkUsageDescription": "仅在你使用设备同步时发现局域网设备，经配对及加密连接同步选中的影像。",
+          "NSPhotoLibraryAddUsageDescription": "仅在用户明确操作时请求修改系统相册。Photo changes require your explicit action.",
+          "NSPhotoLibraryUsageDescription": "允许浏览本机相册。同步时可选择允许从 iCloud 读取所选相册的原片。Allow local Photos browsing. During sync, you can allow iCloud access to originals in the selected album."
+        }
+      }
+    }
+  ],
+  "news": []
+}
