@@ -1,7 +1,7 @@
 {
-  "name": "Nocturne Beta · GitHub",
+  "name": "Nocturne · 国际测试版通道 · GitHub",
   "identifier": "com.nocturne.gallery.beta.source",
-  "subtitle": "通过 AltStore Classic 获取 Nocturne 测试版",
+  "subtitle": "AltStore Classic · 国际测试版通道 · GitHub",
   "sourceURL": "https://raw.githubusercontent.com/altale0218/nocturne-releases/altstore-beta/altstore/beta.json",
   "iconURL": "https://raw.githubusercontent.com/altale0218/nocturne-releases/altstore-beta/altstore/icon.png",
   "website": "https://nocturne-updates.pages.dev/altstore/",
@@ -16,6 +16,15 @@
       "iconURL": "https://raw.githubusercontent.com/altale0218/nocturne-releases/altstore-beta/altstore/icon.png",
       "tintColor": "7853B1",
       "versions": [
+        {
+          "version": "1.5.80",
+          "buildVersion": "263",
+          "date": "2026-12-15",
+          "localizedDescription": "图库顶栏减轻遮罩。iPad 沿用 iPhone 原生导航栏。收藏合并为爱心入口并沿用排行榜顺序。查重支持单页切换，优化密集相似项比对和滚动预加载。",
+          "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.80-beta/Nocturne-iOS-1.5.80-263-AltStore.ipa",
+          "size": 2149263,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.5.77",
           "buildVersion": "259",
