@@ -17,6 +17,15 @@
       "tintColor": "7853B1",
       "versions": [
         {
+          "version": "1.5.82",
+          "buildVersion": "265",
+          "date": "2026-12-15",
+          "localizedDescription": "图库顶部采用系统柔和滚动边缘，模糊从照片向状态栏渐深。优化 iPhone 和 iPad 菜单过渡与多视频预览。进度条根据播放速度和屏幕刷新率动态调节，改进更新线路切换。",
+          "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.82-beta/Nocturne-iOS-1.5.82-265-AltStore.ipa",
+          "size": 2164009,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.5.81",
           "buildVersion": "264",
           "date": "2026-12-15",
