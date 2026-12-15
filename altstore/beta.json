@@ -17,6 +17,15 @@
       "tintColor": "7853B1",
       "versions": [
         {
+          "version": "1.5.81",
+          "buildVersion": "264",
+          "date": "2026-12-15",
+          "localizedDescription": "加强 Private 照片缩略图的身份校验。系统相册接收后更早清理临时文件，恢复前台时检查两库导出残留。Private 浏览器的搜索引擎选择仅在当前窗口生效。",
+          "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.81-beta/Nocturne-iOS-1.5.81-264-AltStore.ipa",
+          "size": 2153082,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.5.80",
           "buildVersion": "263",
           "date": "2026-12-15",
