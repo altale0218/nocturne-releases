@@ -10,7 +10,7 @@
     {
       "name": "Nocturne",
       "bundleIdentifier": "com.nocturne.gallery",
-      "developerName": "Altale",
+      "developerName": "Nocturne",
       "subtitle": "照片与视频图库 · 测试版",
       "localizedDescription": "浏览照片与视频，收藏喜爱的影像，使用标点定位视频并在设备间同步。此 AltStore 版本不含灵动岛实时活动扩展。",
       "iconURL": "https://raw.githubusercontent.com/altale0218/nocturne-releases/altstore-beta/altstore/icon.png",
