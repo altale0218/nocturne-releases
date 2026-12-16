@@ -17,6 +17,15 @@
       "tintColor": "7853B1",
       "versions": [
         {
+          "version": "1.5.85",
+          "buildVersion": "268",
+          "date": "2026-12-16",
+          "localizedDescription": "深浅色、语言和片源大小支持点按整行打开菜单。改善深浅色切换时底栏的颜色同步，修复退出图库时顶部模糊动画未结束的问题，补齐近期版本记录。",
+          "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.85-beta/Nocturne-iOS-1.5.85-268-AltStore.ipa",
+          "size": 2167786,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.5.84",
           "buildVersion": "267",
           "date": "2026-12-16",
@@ -41,15 +50,6 @@
           "localizedDescription": "图库顶部采用系统柔和滚动边缘，模糊从照片向状态栏渐深。优化 iPhone 和 iPad 菜单过渡与多视频预览。进度条根据播放速度和屏幕刷新率动态调节，改进更新线路切换。",
           "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.82-beta/Nocturne-iOS-1.5.82-265-AltStore.ipa",
           "size": 2164009,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.5.81",
-          "buildVersion": "264",
-          "date": "2026-12-15",
-          "localizedDescription": "加强 Private 照片缩略图的身份校验。系统相册接收后更早清理临时文件，恢复前台时检查两库导出残留。Private 浏览器的搜索引擎选择仅在当前窗口生效。",
-          "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.81-beta/Nocturne-iOS-1.5.81-264-AltStore.ipa",
-          "size": 2153082,
           "minOSVersion": "15.0"
         }
       ],
