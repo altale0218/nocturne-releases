@@ -17,6 +17,15 @@
       "tintColor": "7853B1",
       "versions": [
         {
+          "version": "1.5.83",
+          "buildVersion": "266",
+          "date": "2026-12-16",
+          "localizedDescription": "图库、查看器顶部使用系统玻璃按钮，保留喜爱图标颜色。优化更多菜单的高刷新率请求，在菜单收起后恢复图库视频预览。",
+          "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.83-beta/Nocturne-iOS-1.5.83-266-AltStore.ipa",
+          "size": 2163745,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.5.82",
           "buildVersion": "265",
           "date": "2026-12-15",
@@ -41,15 +50,6 @@
           "localizedDescription": "图库顶栏减轻遮罩。iPad 沿用 iPhone 原生导航栏。收藏合并为爱心入口并沿用排行榜顺序。查重支持单页切换，优化密集相似项比对和滚动预加载。",
           "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.80-beta/Nocturne-iOS-1.5.80-263-AltStore.ipa",
           "size": 2149263,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.5.77",
-          "buildVersion": "259",
-          "date": "2026-12-15",
-          "localizedDescription": "Nocturne iOS 1.5.77 · build 259 · 测试版\n图库改用系统滚动边缘效果与固定深色渐变，标题和按钮保持白色。iPad 主导航移至顶部，窄窗分行。移除更多和设置页多余的深色遮罩。",
-          "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.77-beta/Nocturne-iOS-1.5.77-259-AltStore.ipa",
-          "size": 2109639,
           "minOSVersion": "15.0"
         }
       ],
