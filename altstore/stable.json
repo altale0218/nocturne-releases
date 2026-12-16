@@ -1,0 +1,41 @@
+{
+  "name": "Nocturne · 国际正式版通道 · GitHub",
+  "identifier": "com.nocturne.gallery.stable.source",
+  "subtitle": "AltStore Classic · 国际正式版通道 · GitHub",
+  "sourceURL": "https://raw.githubusercontent.com/altale0218/nocturne-releases/altstore-beta/altstore/stable.json",
+  "iconURL": "https://raw.githubusercontent.com/altale0218/nocturne-releases/altstore-beta/altstore/icon.png",
+  "website": "https://github.com/altale0218/nocturne-releases/releases/tag/ios-v1.5.84",
+  "tintColor": "7853B1",
+  "apps": [
+    {
+      "name": "Nocturne",
+      "bundleIdentifier": "com.nocturne.gallery",
+      "developerName": "Nocturne",
+      "subtitle": "照片与视频图库 · 正式版",
+      "localizedDescription": "浏览照片与视频，收藏喜爱的影像，使用标点定位视频并在设备间同步。此 AltStore 版本不含灵动岛实时活动扩展。",
+      "iconURL": "https://raw.githubusercontent.com/altale0218/nocturne-releases/altstore-beta/altstore/icon.png",
+      "tintColor": "7853B1",
+      "versions": [
+        {
+          "version": "1.5.84",
+          "buildVersion": "267",
+          "date": "2026-12-16",
+          "localizedDescription": "统一“更多”菜单的横向进退场和返回位置，优化查重、文件夹和滚动性能。改进图库顶部渐变、查看器玻璃按钮与视频进度条。",
+          "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.84/Nocturne-iOS-1.5.84-267-AltStore.ipa",
+          "size": 2166146,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "仅用于在你启用后验证身份并解锁Nocturne Private；密码入口始终保留。",
+          "NSLocalNetworkUsageDescription": "仅在你使用设备同步时发现局域网设备，经配对及加密连接同步选中的影像。",
+          "NSPhotoLibraryAddUsageDescription": "仅在用户明确操作时请求修改系统相册。Photo changes require your explicit action.",
+          "NSPhotoLibraryUsageDescription": "允许浏览本机相册。同步时可选择允许从 iCloud 读取所选相册的原片。Allow local Photos browsing. During sync, you can allow iCloud access to originals in the selected album."
+        }
+      }
+    }
+  ],
+  "news": []
+}
