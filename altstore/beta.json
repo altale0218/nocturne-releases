@@ -17,6 +17,15 @@
       "tintColor": "7853B1",
       "versions": [
         {
+          "version": "1.5.84",
+          "buildVersion": "267",
+          "date": "2026-12-16",
+          "localizedDescription": "统一“更多”二级页面的横向进退动画，返回时保留列表位置。优化查重入口和文件夹导航，减少打开前的等待。",
+          "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.84-beta/Nocturne-iOS-1.5.84-267-AltStore.ipa",
+          "size": 2166146,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.5.83",
           "buildVersion": "266",
           "date": "2026-12-16",
@@ -41,15 +50,6 @@
           "localizedDescription": "加强 Private 照片缩略图的身份校验。系统相册接收后更早清理临时文件，恢复前台时检查两库导出残留。Private 浏览器的搜索引擎选择仅在当前窗口生效。",
           "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.81-beta/Nocturne-iOS-1.5.81-264-AltStore.ipa",
           "size": 2153082,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.5.80",
-          "buildVersion": "263",
-          "date": "2026-12-15",
-          "localizedDescription": "图库顶栏减轻遮罩。iPad 沿用 iPhone 原生导航栏。收藏合并为爱心入口并沿用排行榜顺序。查重支持单页切换，优化密集相似项比对和滚动预加载。",
-          "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.80-beta/Nocturne-iOS-1.5.80-263-AltStore.ipa",
-          "size": 2149263,
           "minOSVersion": "15.0"
         }
       ],
