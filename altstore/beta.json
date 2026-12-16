@@ -17,6 +17,15 @@
       "tintColor": "7853B1",
       "versions": [
         {
+          "version": "1.5.87",
+          "buildVersion": "270",
+          "date": "2026-12-16",
+          "localizedDescription": "多视频预览可选上限提高到 24 条，保留当前设置。完善五种语言的图库、查看器、浏览器、Private、同步和更新提示。",
+          "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.87-beta/Nocturne-iOS-1.5.87-270-AltStore.ipa",
+          "size": 2282514,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.5.85",
           "buildVersion": "268",
           "date": "2026-12-16",
@@ -42,24 +51,15 @@
           "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.83-beta/Nocturne-iOS-1.5.83-266-AltStore.ipa",
           "size": 2163745,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.5.82",
-          "buildVersion": "265",
-          "date": "2026-12-15",
-          "localizedDescription": "图库顶部采用系统柔和滚动边缘，模糊从照片向状态栏渐深。优化 iPhone 和 iPad 菜单过渡与多视频预览。进度条根据播放速度和屏幕刷新率动态调节，改进更新线路切换。",
-          "downloadURL": "https://github.com/altale0218/nocturne-releases/releases/download/ios-v1.5.82-beta/Nocturne-iOS-1.5.82-265-AltStore.ipa",
-          "size": 2164009,
-          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSFaceIDUsageDescription": "仅用于在你启用后验证身份并解锁Nocturne Private；密码入口始终保留。",
-          "NSLocalNetworkUsageDescription": "仅在你使用设备同步时发现局域网设备，经配对及加密连接同步选中的影像。",
-          "NSPhotoLibraryAddUsageDescription": "仅在用户明确操作时请求修改系统相册。Photo changes require your explicit action.",
-          "NSPhotoLibraryUsageDescription": "允许浏览本机相册。同步时可选择允许从 iCloud 读取所选相册的原片。Allow local Photos browsing. During sync, you can allow iCloud access to originals in the selected album."
+          "NSFaceIDUsageDescription": "仅在启用后用于验证身份并解锁 Nocturne Private，也可以用密码解锁。",
+          "NSLocalNetworkUsageDescription": "使用设备同步时发现局域网设备，配对后通过加密连接同步所选影像。",
+          "NSPhotoLibraryAddUsageDescription": "只在你主动操作时更改系统相册。",
+          "NSPhotoLibraryUsageDescription": "浏览本机相册。同步时可选择从 iCloud 读取所选相册的原片。"
         }
       }
     }
